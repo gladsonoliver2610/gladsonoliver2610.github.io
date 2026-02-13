@@ -1,0 +1,39 @@
+body {
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+h1 {
+    color: cyan;
+}
+img {
+    border-radius: 50%;
+    margin-top: 20px;
+}
+h2 {
+    margin-top: 40px;
+    color: yellow;
+}
+.project {
+    background-color: #222;
+    padding: 20px;
+    margin: 20px auto;
+    width: 60%;
+    border-radius: 10px;
+}
+.project h3 {
+    color: cyan;
+}
+.contact {
+    margin-top: 20px;
+}
+
+a {
+    color: orange;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+}
